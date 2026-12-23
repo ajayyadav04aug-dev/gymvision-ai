@@ -1,11 +1,9 @@
 /// <reference types="vite/client" />
-
 import { AnalyticsSummary, UserProfile, WorkoutSession } from "../types";
 
 export const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000";
 export const WS_BASE =
   import.meta.env.VITE_WS_URL || API_BASE.replace(/^http/, "ws");
-
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {
     headers: { "Content-Type": "application/json" },
