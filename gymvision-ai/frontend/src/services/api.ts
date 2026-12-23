@@ -1,3 +1,5 @@
+/// <reference types="vite/client" />
+
 import { AnalyticsSummary, UserProfile, WorkoutSession } from "../types";
 
 export const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000";
